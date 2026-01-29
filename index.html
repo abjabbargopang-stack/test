@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+                    //print 5 student//
+        let student=["abdul","jabbar", "saeed", "sobdar", "ali"]
+        document.write(student,"<br>")
+
+                    //print the 3 student//
+        let three=["abdul","jabbar", "saeed", "sobdar", "ali"]
+        document.write(three[3],"<br>")
+
+                    //add the new name//
+        let add=["abdul","jabbar", "saeed", "sobdar", "ali"]
+        add.push("yasir")
+        document.write(add,"<br>")
+
+                    //remove the last name//
+         let remove=["abdul","jabbar", "saeed", "sobdar", "ali"]
+        remove.pop()
+        document.write(remove,"<br>")
+
+                    // first name pele add karo//
+        let unshift=["abdul","jabbar", "saeed", "sobdar", "ali"]
+        unshift.unshift("yasir")
+        document.write(unshift,"<br>")
+
+                    //remove the first name from the this array//
+        let shift=["abdul","jabbar", "saeed", "sobdar", "ali"]
+        shift.shift()
+        document.write(shift,"<br>")
+
+                    //record the total of student//
+        let length=["abdul","jabbar", "saeed", "sobdar", "ali"]
+        document.write(length.length,"<br>")
+                    //find the indexof//
+        let indexOf=["abdul","jabbar", "saeed", "sobdar", "ali"]
+        document.write(indexOf.indexOf("saeed"),"<br>")
+
+                    //find the valuce if condition is true or false//
+        let include=["abdul","jabbar", "saeed", "sobdar", "ali"]
+        document.write(include.includes("abdul"),"<br>")
+
+                //slice array mye print karta hye//
+        let slice=["abdul","jabbar", "saeed", "sobdar", "ali"]
+        let newSlice=slice.slice(0,2);
+        document.write(newSlice,"<br>")
+
+
+        //splice tells us the remove the 2nd value of the this array//
+        let splice=["abdul","jabbar", "saeed", "sobdar", "ali"]
+        splice.splice(1,1)
+        document.write(splice,"<br>")
+
+                    //total array//
+         let products=["candy","apple", "banana", "orange", "mango"]
+        products.push("new product")
+        products.pop()
+        document.write(products.length)
+    </script>
+</body>
+</html>
